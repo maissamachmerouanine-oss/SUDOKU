@@ -1,0 +1,14 @@
+C:\Users\Lenovo\Desktop\sudoku\obj\Debug\net9.0\sudoku.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\sudoku\obj\Debug\net9.0\sudoku.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\sudoku\obj\Debug\net9.0\sudoku.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\sudoku\obj\Debug\net9.0\sudoku.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\sudoku\bin\Debug\net9.0\sudoku.exe
+C:\Users\Lenovo\Desktop\sudoku\bin\Debug\net9.0\sudoku.deps.json
+C:\Users\Lenovo\Desktop\sudoku\bin\Debug\net9.0\sudoku.runtimeconfig.json
+C:\Users\Lenovo\Desktop\sudoku\bin\Debug\net9.0\sudoku.dll
+C:\Users\Lenovo\Desktop\sudoku\bin\Debug\net9.0\sudoku.pdb
+C:\Users\Lenovo\Desktop\sudoku\obj\Debug\net9.0\sudoku.dll
+C:\Users\Lenovo\Desktop\sudoku\obj\Debug\net9.0\refint\sudoku.dll
+C:\Users\Lenovo\Desktop\sudoku\obj\Debug\net9.0\sudoku.pdb
+C:\Users\Lenovo\Desktop\sudoku\obj\Debug\net9.0\sudoku.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\sudoku\obj\Debug\net9.0\ref\sudoku.dll
